@@ -52,6 +52,9 @@ The dashboard was created by importing the raw HR data into **Microsoft Power BI
 
 Interactive charts, KPI cards, slicers, and filters were used to visualize employee demographics, attrition, department performance, job roles, salary trends, satisfaction levels, and workforce characteristics in an easy-to-understand dashboard.
 
+#HR Dashboard
+<a href="https://github.com/sagarkanta228/HR-Analytics-Dashboard/blob/main/HR%20Analytics.pbix">HR Dashboard</a>
+
 ## Key Insights
 
 * Identified departments and job roles with higher employee attrition.

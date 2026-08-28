@@ -1,7 +1,3 @@
-Yes — you want the **HR Analytics Dashboard README** written in the **same professional GitHub format and structure** as your Retail Sales Dashboard, but **without the Dashboard Screenshot/Image section**.
-
-Here is a clean, proper version you can directly paste into `README.md`:
-
 # HR Analytics Dashboard (Power BI)
 
 An interactive **HR Analytics Dashboard built using Microsoft Power BI** to analyze employee data, workforce trends, attrition, demographics, job roles, and other key HR metrics using interactive visualizations, KPIs, filters, and DAX measures.
